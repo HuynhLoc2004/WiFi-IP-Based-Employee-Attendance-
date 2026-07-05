@@ -1,5 +1,13 @@
 export type PolicyEnvironment = "test" | "staging" | "production";
 
+export interface IpWhitelistEntry {
+  id: string;
+  ipAddress: string; // IP address or CIDR range
+  label: string;
+  enabled: boolean;
+  siteId?: string; // Optional, for multi-site support
+}
+
 export type ActivePolicyContextResponse =
   | {
       status: "ACTIVE";
@@ -11,6 +19,7 @@ export type ActivePolicyContextResponse =
         disabledEntryCount?: number;
         siteLabels?: string[];
       };
+      ipWhitelist: IpWhitelistEntry[]; // Add the full IP whitelist
       timeWindows: {
         onTime: { start: string; end: string };
         late: { start: string; end: string };

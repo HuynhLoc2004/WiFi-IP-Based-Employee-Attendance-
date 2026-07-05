@@ -1,13 +1,17 @@
 import { Router } from 'express';
-import { getActivePolicyUseCase } from './active-policy.use-case';
-import { rbacGuard } from '../auth/rbac.guard';
+import { getActivePolicyUseCase } from './active-policy.use-case.js';
+import { rbacGuard } from '../auth/rbac.guard.js';
+import { IpWhitelistService } from './ip-whitelist.service.js';
+import { RuntimeEnvironment } from '../environment/runtime-environment.js';
 
 const policyRouter = Router();
 
 policyRouter.get('/active', rbacGuard(['admin']), async (req, res) => {
   try {
     // Mocking dependencies for now
-    const policy = await getActivePolicyUseCase({} as any, {} as any)();
+    const runtimeEnv = new RuntimeEnvironment();
+    const ipWhitelistService = new IpWhitelistService(runtimeEnv);
+    const policy = await getActivePolicyUseCase({} as any, runtimeEnv, ipWhitelistService)();
     res.json(policy);
   } catch (error) {
     console.error(error);

@@ -1,5 +1,5 @@
 import express from 'express';
-import { policyRouter } from './modules/policy/policy.controller';
+import { policyRouter } from './modules/policy/policy.controller.js';
 
 const app = express();
 const port = process.env.PORT || 3000;

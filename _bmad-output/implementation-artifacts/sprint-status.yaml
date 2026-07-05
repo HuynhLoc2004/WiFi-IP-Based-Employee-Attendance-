@@ -50,7 +50,7 @@ story_location: _bmad-output/implementation-artifacts
 development_status:
   epic-1: in-progress
   1-1-view-active-policy-and-environment-context: done
-  1-2-configure-ip-whitelist-by-environment: ready-for-dev
+  1-2-configure-ip-whitelist-by-environment: in-progress
   1-3-configure-timezone-and-attendance-windows: backlog
   1-4-publish-immutable-policy-versions-with-audit: backlog
   1-5-enforce-test-and-production-isolation-guardrails: backlog

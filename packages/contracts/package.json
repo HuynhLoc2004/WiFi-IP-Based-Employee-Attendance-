@@ -1,5 +1,9 @@
 {
   "name": "@trust-attendance/contracts",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./policy": "./src/policy.ts"
+  }
 }

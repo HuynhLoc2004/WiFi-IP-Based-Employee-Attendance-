@@ -6,6 +6,8 @@
     "rootDir": "../../",
     "esModuleInterop": true,
     "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
     "paths": {
       "@contracts/*": ["../../packages/contracts/src/*"]
     }

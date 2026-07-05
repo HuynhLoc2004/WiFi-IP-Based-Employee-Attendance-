@@ -1,7 +1,9 @@
 export const contractsPackageName = "@trust-attendance/contracts";
 export type {
   ActivePolicyContextResponse,
-  AttendanceTimeWindow,
   PolicyEnvironment,
-  WhitelistSummary,
-} from "./policy";
+  PolicyVersion,
+  IpWhitelistEntry,
+  TimeWindow,
+  TimePolicyConfig,
+} from "./policy.js";

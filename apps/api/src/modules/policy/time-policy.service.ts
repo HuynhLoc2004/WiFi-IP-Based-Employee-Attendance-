@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { TimePolicyConfig, TimeWindow } from '@contracts/policy';
+import type { TimePolicyConfig, TimeWindow } from '@contracts/policy.js';
 
 @Injectable()
 export class TimePolicyService {

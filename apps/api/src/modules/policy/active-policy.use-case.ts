@@ -1,5 +1,5 @@
 import type { ActivePolicyContextResponse, PolicyEnvironment } from '@trust-attendance/contracts/policy';
-import { PolicyRepositoryPort } from './policy.repository.port.js';
+import type { PolicyRepositoryPort } from './policy.repository.port.js';
 import { RuntimeEnvironment } from '../environment/runtime-environment.js';
 import { IpWhitelistService } from './ip-whitelist.service.js';
 import { TimePolicyService } from './time-policy.service.js';

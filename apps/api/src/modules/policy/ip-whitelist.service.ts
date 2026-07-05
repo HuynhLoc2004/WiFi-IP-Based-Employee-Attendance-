@@ -11,7 +11,7 @@ export class IpWhitelistService {
   getIpWhitelist(): IpWhitelistEntry[] {
     const environment = this.runtimeEnvironment.getEnvironment();
 
-    if (environment === 'test' || environment === 'development') {
+    if (environment === 'test') {
       // Mock/sandbox IPs for test/development environments
       return [
         { id: 'mock-1', ipAddress: '127.0.0.1', label: 'Localhost', enabled: true },

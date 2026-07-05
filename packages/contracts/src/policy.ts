@@ -36,11 +36,24 @@ export type ActivePolicyContextResponse =
         late: TimeWindow;
       };
       duplicateScope: "employee-business-date";
-      checkInFailClosed: false;
-    }
-  | {
-      status: "MISSING_POLICY";
-      environment: PolicyEnvironment;
-      message: string;
-      checkInFailClosed: boolean;
-    };
+       checkInFailClosed: false;
+     }
+   | {
+       status: "MISSING_POLICY";
+       environment: PolicyEnvironment;
+       message: string;
+       checkInFailClosed: boolean;
+     };
+
+export interface PolicyVersion {
+  policyVersionId: string;
+  environment: PolicyEnvironment;
+  effectiveFrom: string; // ISO date string
+  timezone: string;
+  onTimeWindow: TimeWindow;
+  lateWindow: TimeWindow;
+  ipWhitelist: IpWhitelistEntry[];
+  duplicateScope: "employee-business-date"; // Assuming this is fixed for now
+  failedAttemptAudit: boolean; // Whether failed attempts create audit events
+  failedAttemptReceipt: boolean; // Whether failed attempts generate employee-visible receipts
+}

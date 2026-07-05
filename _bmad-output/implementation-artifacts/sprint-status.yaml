@@ -51,8 +51,8 @@ development_status:
   epic-1: in-progress
   1-1-view-active-policy-and-environment-context: done
   1-2-configure-ip-whitelist-by-environment: done
-  1-3-configure-timezone-and-attendance-windows: in-progress
-  1-4-publish-immutable-policy-versions-with-audit: backlog
+  1-3-configure-timezone-and-attendance-windows: done
+  1-4-publish-immutable-policy-versions-with-audit: in-progress
   1-5-enforce-test-and-production-isolation-guardrails: backlog
   epic-1-retrospective: optional
   epic-2: backlog

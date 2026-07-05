@@ -8,6 +8,17 @@ export interface IpWhitelistEntry {
   siteId?: string; // Optional, for multi-site support
 }
 
+export interface TimeWindow {
+  start: string; // e.g., "08:00"
+  end: string;   // e.g., "09:00"
+}
+
+export interface TimePolicyConfig {
+  timezone: string; // e.g., "Asia/Saigon"
+  onTimeWindow: TimeWindow;
+  lateWindow: TimeWindow;
+}
+
 export type ActivePolicyContextResponse =
   | {
       status: "ACTIVE";
@@ -21,8 +32,8 @@ export type ActivePolicyContextResponse =
       };
       ipWhitelist: IpWhitelistEntry[]; // Add the full IP whitelist
       timeWindows: {
-        onTime: { start: string; end: string };
-        late: { start: string; end: string };
+        onTime: TimeWindow;
+        late: TimeWindow;
       };
       duplicateScope: "employee-business-date";
       checkInFailClosed: false;

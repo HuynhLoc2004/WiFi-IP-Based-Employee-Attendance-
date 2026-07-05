@@ -2,11 +2,13 @@ import type { ActivePolicyContextResponse, PolicyEnvironment } from '@trust-atte
 import { PolicyRepositoryPort } from './policy.repository.port.js';
 import { RuntimeEnvironment } from '../environment/runtime-environment.js';
 import { IpWhitelistService } from './ip-whitelist.service.js';
+import { TimePolicyService } from './time-policy.service.js';
 
 export function getActivePolicyUseCase(
   policyRepository: PolicyRepositoryPort,
   runtimeEnvironment: RuntimeEnvironment,
-  ipWhitelistService: IpWhitelistService
+  ipWhitelistService: IpWhitelistService,
+  timePolicyService: TimePolicyService
 ): () => Promise<ActivePolicyContextResponse> {
   return async () => {
     const environment: PolicyEnvironment = runtimeEnvironment.getEnvironment();
@@ -23,12 +25,13 @@ export function getActivePolicyUseCase(
     } else {
       const ipWhitelist = ipWhitelistService.getIpWhitelist();
       const siteLabels = [...new Set(ipWhitelist.map(e => e.siteId).filter(Boolean) as string[])];
+      const timePolicy = timePolicyService.getActiveTimePolicy();
 
       return {
         status: 'ACTIVE',
         environment: environment,
         policyVersionId: 'mock-policy-v1',
-        timezone: 'Asia/Saigon',
+        timezone: timePolicy.timezone,
         ipWhitelist: ipWhitelist,
         whitelistSummary: {
           enabledEntryCount: ipWhitelist.filter(e => e.enabled).length,
@@ -36,8 +39,8 @@ export function getActivePolicyUseCase(
           siteLabels: siteLabels.length > 0 ? siteLabels : undefined,
         },
         timeWindows: {
-          onTime: { start: '08:00', end: '09:00' },
-          late: { start: '09:01', end: '10:00' },
+          onTime: timePolicy.onTimeWindow,
+          late: timePolicy.lateWindow,
         },
         duplicateScope: 'employee-business-date',
         checkInFailClosed: false,

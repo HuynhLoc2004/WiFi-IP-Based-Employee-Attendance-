@@ -31,5 +31,19 @@
   "bugs": {
     "url": "https://github.com/HuynhLoc2004/WiFi-IP-Based-Employee-Attendance-/issues"
   },
-  "homepage": "https://github.com/HuynhLoc2004/WiFi-IP-Based-Employee-Attendance-#readme"
+  "homepage": "https://github.com/HuynhLoc2004/WiFi-IP-Based-Employee-Attendance-#readme",
+  "dependencies": {
+    "@nestjs/common": "^11.1.27",
+    "@nestjs/core": "^11.1.27",
+    "next": "^16.2.10",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3"
+  }
 }

@@ -1,0 +1,35 @@
+{
+  "name": "trust-attendance-mvp",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "node scripts/typecheck.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HuynhLoc2004/WiFi-IP-Based-Employee-Attendance-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HuynhLoc2004/WiFi-IP-Based-Employee-Attendance-/issues"
+  },
+  "homepage": "https://github.com/HuynhLoc2004/WiFi-IP-Based-Employee-Attendance-#readme"
+}

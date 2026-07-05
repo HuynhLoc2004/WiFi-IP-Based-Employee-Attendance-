@@ -1,0 +1,76 @@
+# generated: 2026-07-05T22:39:32+07:00
+# last_updated: 2026-07-05T22:46:09+07:00
+# project: TestBmad-methods
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog -> in-progress: Automatically when first story is created (via create-story)
+#   - in-progress -> done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# Action Item Status:
+#   - open: Committed during a retrospective, not yet addressed
+#   - in-progress: Actively being worked on
+#   - done: Completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+# - Retrospective appends its action items to action_items; sprint-status surfaces open ones
+
+generated: 2026-07-05T22:39:32+07:00
+last_updated: 2026-07-05T22:46:09+07:00
+project: TestBmad-methods
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: in-progress
+  1-1-view-active-policy-and-environment-context: done
+  1-2-configure-ip-whitelist-by-environment: ready-for-dev
+  1-3-configure-timezone-and-attendance-windows: backlog
+  1-4-publish-immutable-policy-versions-with-audit: backlog
+  1-5-enforce-test-and-production-isolation-guardrails: backlog
+  epic-1-retrospective: optional
+  epic-2: backlog
+  2-1-view-current-check-in-status: backlog
+  2-2-submit-check-in-through-server-policy-engine: backlog
+  2-3-record-successful-on-time-and-late-check-ins-with-receipt: backlog
+  2-4-display-time-window-and-network-rejection-outcomes: backlog
+  2-5-prevent-duplicate-valid-check-ins: backlog
+  epic-2-retrospective: optional
+  epic-3: backlog
+  3-1-view-production-attendance-report-with-default-test-data-exclusion: backlog
+  3-2-filter-attendance-report-and-show-summary-counts: backlog
+  3-3-lookup-receipt-by-receiptcode: backlog
+  3-4-view-auditdetail-with-role-based-access: backlog
+  3-5-export-attendance-report-with-permission-and-audit-controls: backlog
+  epic-3-retrospective: optional
+  epic-4: backlog
+  4-1-preserve-immutable-attendance-records-and-receipts: backlog
+  4-2-capture-complete-auditdetail-for-check-in-decisions: backlog
+  4-3-append-audit-events-for-critical-attendance-workflows: backlog
+  epic-4-retrospective: optional
